@@ -1,0 +1,18 @@
+# Configuração com credenciais (NUNCA subir para o GitHub!)
+config.json
+
+# Conteúdo gerado
+conteudo_semanal.json
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "access_token": "SEU_ACCESS_TOKEN_AQUI",
+  "app_id": "SEU_APP_ID_AQUI",
+  "app_secret": "SEU_APP_SECRET_AQUI",
+  "page_id": "SEU_FACEBOOK_PAGE_ID_AQUI",
+  "instagram_account_id": "",
+  "timezone": "America/Sao_Paulo",
+  "notas": {
+    "como_obter_token": "https://developers.facebook.com/tools/explorer/ → Selecione seu App → Permissões: instagram_basic, instagram_content_publish, pages_read_engagement → Gere o Token",
+    "como_obter_page_id": "https://www.facebook.com/YOUR_PAGE/about → Page ID aparece no final da URL ou nas configurações da página",
+    "renovar_token": "Execute: python instagram_scheduler.py → opção renovar token (a cada 50 dias para segurança)",
+    "validade_token": "Token de longa duração = ~60 dias. Renove ANTES de expirar!"
+  }
+}
